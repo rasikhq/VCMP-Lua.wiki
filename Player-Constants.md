@@ -11,3 +11,20 @@
 * hasMarker / showOnRadar — Enable or disable player's marker on radar
 * chatTags — Enable or disable player's chat tags
 * drunkEffects — Toggle drunk effects
+
+## PlayerState
+* none
+* normal
+* aim
+* driver
+* passenger
+* enterDriver
+* enterPassenger
+* exit
+* unspawned
+
+## PlayerUpdate
+* normal
+* aiming
+* driver
+* passenger
