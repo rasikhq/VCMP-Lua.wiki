@@ -11,7 +11,7 @@ bool Event.bind(string eventName, function handler)
 * _function_ handler - The function that will be called when the event is triggered
 
 ### Returns
-_bool_ - **true** if the event was successfully vound, **false** if something went wrong.
+_bool_ - **true** if the event was successfully bound, **false** if something went wrong.
 
 ### Example
 ```lua
