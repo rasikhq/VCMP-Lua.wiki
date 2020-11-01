@@ -12,6 +12,11 @@ Timer Timer.create(function callback, int interval, int repeat [, ...optionalPar
 ### Returns
 _Instance_ - **Timer** instance/object if the timer was created successfully, **nil** if something went wrong.
 
+***
+## Note: Hidden Handler Var
+When a timer callback/handler is executed, a hidden _thisTimer_ variable is passed which references the current Timer instance being executed. This can be used to neatly deal with timers which aren't stored in a variable. Check Timer.destroy page example to see how its used.
+***
+
 ### Example
 ```lua
 Timer.create(function(myNun, myMsg)
