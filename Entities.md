@@ -1,5 +1,5 @@
 # Generic Entities
-* [Stream](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Class)
+* [Stream](https://github.com/DizzasTeR/VCMP-Lua/wiki/Stream-Class)
 * [Bind](https://github.com/DizzasTeR/VCMP-Lua/wiki/Bind-Class)
 * [Timer](https://github.com/DizzasTeR/VCMP-Lua/wiki/Timer-Class)
 
