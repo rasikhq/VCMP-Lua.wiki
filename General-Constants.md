@@ -21,7 +21,7 @@
 * classes
 * chatTags
 * backfaceCulling
-* meliBladeDamage
+* heliBladeDamage
 * perfectHandling
 * showMarkers
 
