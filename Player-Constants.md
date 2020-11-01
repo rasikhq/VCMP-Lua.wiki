@@ -12,6 +12,8 @@
 * chatTags — Enable or disable player's chat tags
 * drunkEffects — Toggle drunk effects
 
+***
+
 ## PlayerState
 * none
 * normal
@@ -22,6 +24,8 @@
 * enterPassenger
 * exit
 * unspawned
+
+***
 
 ## PlayerUpdate
 * normal
