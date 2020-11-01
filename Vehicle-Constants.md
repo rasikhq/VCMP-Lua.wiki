@@ -9,6 +9,8 @@
 * sirent — Toggle vehicle siren
 * singleUse — _Not documented_
 
+***
+
 ## VehicleSpeed
 * normal
 * normalRelative
