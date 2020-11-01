@@ -27,11 +27,9 @@
 ### General Example
 
 ```lua
-local player = Player.findByID(0)
-if player then
-    player.health = 200
-    player:msg("Your health is now: "..player.health.."%")
-else
-    Logger.warn("Player with id 0 not found. Total players in-game: "..Player.count())
-end
+local stream = Stream:new()
+stream:writeString("Hello!")
+stream:writeNumber(10)
+stream:writeFloat(3.14)
+stream:send()
 ```
