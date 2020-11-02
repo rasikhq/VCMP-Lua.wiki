@@ -7,6 +7,6 @@
 # Entities
 * [Player](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Class)
 * [Vehicle](https://github.com/DizzasTeR/VCMP-Lua/wiki/Vehicle-Class)
-* Object
-* Checkpoint
-* Pickup
+* [Object](https://github.com/DizzasTeR/VCMP-Lua/wiki/Object-Class)
+* [Checkpoint](https://github.com/DizzasTeR/VCMP-Lua/wiki/Checkpoint-Class)
+* [Pickup](https://github.com/DizzasTeR/VCMP-Lua/wiki/Pickup-Class)
