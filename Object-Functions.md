@@ -41,8 +41,8 @@ Object:new(int model, int world, table transform)
 * position — Table
 * angle — Table
 * world — int
-* trackShots — bool **(TO BE ADDED)**
-* trackTouch — bool **(TO BE ADDED)**
+* trackShots — bool
+* trackTouch — bool
 
 ### General Example
 
