@@ -1,6 +1,6 @@
 # Pickup
 
-Represents the Pickup object. Provides utilities to manage entities in the server
+Represents the Pickup object. Provides utilities to manage pickups in the server
 
 ***
 
