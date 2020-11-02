@@ -3,6 +3,7 @@
 A simple class that provides functionality to log information
 
 ## Static Class Methods
+* setLevel(int level) — 1: Info level | 2: Warn level | 3: Error level
 * info(string message)
 * warn(string message)
 * error(string message)
@@ -12,4 +13,7 @@ A simple class that provides functionality to log information
 Logger.info("An info log")
 Logger.warn("A warning log")
 Logger.error("An error log")
+
+Logger.setLevel(2)
+Logger.error("This error log won't be displayed")
 ```
