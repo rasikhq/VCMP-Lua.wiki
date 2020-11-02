@@ -16,10 +16,8 @@ _int_ - Last row id or false if something went wrong
 
 ### Example
 ```lua
-if MySQLTests.insert then
-    local row_id = connection:insert("INSERT INTO test_table (name) VALUES (?)", {"omaigawd2"})
-    if row_id ~= false then
-        print("Received row id: "..tostring(row_id))
-    end
+local row_id = connection:insert("INSERT INTO test_table (name) VALUES (?)", {"omaigawd2"})
+if row_id ~= false then
+    print("Received row id: "..tostring(row_id))
 end
 ```
