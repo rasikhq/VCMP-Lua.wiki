@@ -1,4 +1,5 @@
 # Generic Classes
+* [Logger](https://github.com/DizzasTeR/VCMP-Lua/wiki/Logger-Class)
 * [Server](https://github.com/DizzasTeR/VCMP-Lua/wiki/Server-Class)
 * [Stream](https://github.com/DizzasTeR/VCMP-Lua/wiki/Stream-Class)
 * [Bind](https://github.com/DizzasTeR/VCMP-Lua/wiki/Bind-Class)
