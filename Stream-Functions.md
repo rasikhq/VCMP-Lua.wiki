@@ -10,7 +10,7 @@
 * readFloat() — Read data as decimal/number
 * readString() — Read data as text
 
-* writeBtye(uint8_t data) — Write bytes into data stream
+* writeByte(uint8_t data) — Write bytes into data stream
 * writeNumber(int data) — Write integer/number into data stream
 * writeFloat(float data) — Write a decimal into data stream
 * writeString(string data) — Write text into data stream
