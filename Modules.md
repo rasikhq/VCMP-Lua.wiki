@@ -1,4 +1,4 @@
 # Modules
 
-* [MySQL](https://github.com/DizzasTeR/VCMP-Lua/wiki/Modules/MySQL-Module)
-* [Hashing](https://github.com/DizzasTeR/VCMP-Lua/wiki/Modules/Hashing-Module)
+* [MySQL](https://github.com/DizzasTeR/VCMP-Lua/wiki/MySQL-Module)
+* [Hashing](https://github.com/DizzasTeR/VCMP-Lua/wiki/Hashing-Module)
