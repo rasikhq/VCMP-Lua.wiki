@@ -19,7 +19,7 @@ When a timer callback/handler is executed, a hidden _thisTimer_ variable is pass
 
 ### Example
 ```lua
-Timer.create(function(myNun, myMsg)
+Timer.create(function(myNum, myMsg)
     Logger.info("["..myNum.."] -> "..myMsg) 
 end, 1000, 1, 100, "My Message")
 ```
