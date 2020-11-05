@@ -3,10 +3,12 @@
 A simple class that provides functionality to log information
 
 ## Static Class Methods
-* setLevel(int level) — 1: Info level | 2: Warn level | 3: Error level
+* setLevel(int level) — 0: Debug level | 1: Info level | 2: Warn level | 3: Error level | 4: Critical level
+* debug(string message)
 * info(string message)
 * warn(string message)
 * error(string message)
+* critical(string message)
 
 ## Example
 ```lua
