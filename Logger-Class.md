@@ -17,5 +17,5 @@ Logger.warn("A warning log")
 Logger.error("An error log")
 
 Logger.setLevel(2)
-Logger.error("This error log won't be displayed")
+Logger.error("This error log won't be displayed but will be logged in the logfile if specified")
 ```
