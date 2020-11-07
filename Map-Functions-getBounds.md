@@ -1,7 +1,7 @@
 ## getBounds
 Returns map boundaries
 ```cpp
-Table Server.getBounds()
+Table Map.getBounds()
 ```
 
 ### Parameters
@@ -21,7 +21,7 @@ _Table_ - A table with following:
 ### Example
 ```lua
 Event.bind("onServerInit", function()
-    local bounds = Server.getBounds()
+    local bounds = Map.getBounds()
     print(bounds.max_X)
 end)
 ```
