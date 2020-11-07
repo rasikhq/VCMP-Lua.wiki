@@ -2,7 +2,8 @@
 ***
 ## Server Class
 
-### Functions
+## Functions
+### Settings
 * [getSettings()](https://github.com/DizzasTeR/VCMP-Lua/wiki/Server-Functions-getSettings)
 
 * getOption(ServerOption option) — Gets value of a server option
@@ -14,6 +15,7 @@
 * getPassword() — _string_ Server Password
 * setPassword(string newServerPassword)
 
+### Class Selection Settings
 * setClassPosition:
     * setClassPosition(Table position)
     * setClassPosition(float x, float y, float z)
@@ -26,18 +28,9 @@
     * setClassCameraLook(Table position)
     * setClassCameraLook(float x, float y, float z)
 
-* [getBounds()](https://github.com/DizzasTeR/VCMP-Lua/wiki/Server-Functions-getBounds)
-* setBounds(float max_X, float min_X, float max_Y, float min_Y)
-
+### Skin
 * getSkinID(string skinName)
 * getSkinName(int skinID)
-
-* getWeaponID(string weaponName)
-* getWeaponName(int weaponID)
-
-* getDistrictName:
-    * getDistrictName(Table position)
-    * getDistrictName(float x, float y, float z)
 
 ***
 
