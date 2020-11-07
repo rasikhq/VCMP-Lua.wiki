@@ -10,3 +10,7 @@
 * hideObjectRaw(int model, int x, int y, int z)
 * showObject(int model, int x, int y, int z)
 * showAllObjects()
+
+* getDistrictName:
+    * getDistrictName(Table position)
+    * getDistrictName(float x, float y, float z)
