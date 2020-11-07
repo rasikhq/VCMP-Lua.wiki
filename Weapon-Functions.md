@@ -11,5 +11,7 @@
 * reset(int weaponID) — Reset all fields for this weapon
 * resetAll() — Reset ALL fields for ALL weapons
 
+***
+
 * getWeaponID(string weaponName)
 * getWeaponName(int weaponID)
