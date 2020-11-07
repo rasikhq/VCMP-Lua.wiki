@@ -12,6 +12,8 @@
 * setOption(PlayerOption option, bool status) — Sets state of a player option
 * getOption(PlayerOption option) — Gets the state of a player option
 * isPlayerStreamed(Player otherPlayer)
+* playSound(int sound)
+* playSound3D(int sound [, table position OR float x, float y, float z])
 * setWeapon(int weaponID, int ammo)
 * giveWeapon(int weaponID, int ammo)
 
