@@ -1,6 +1,6 @@
 # SQLiteDatabase
 ## createBackup
-Executes a sqlite query
+Creates a database backup file
 ```cpp
 int SQLiteDatabase:createBackup()
 ```
