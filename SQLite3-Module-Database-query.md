@@ -2,7 +2,7 @@
 ## query
 Executes a sqlite query
 ```cpp
-int SQLiteDatabase:query(string query [, ...optionalParameters])
+Table SQLiteDatabase:query(string query [, ...optionalParameters])
 ```
 
 ### Parameters
@@ -10,7 +10,7 @@ int SQLiteDatabase:query(string query [, ...optionalParameters])
 * _optional_ optionalParameters — Forward any extra parameters with the query (Used for prepared statements)
 
 ### Returns
-_int_ - Return code
+_Table_ - A table with the fetched rows stored in numerical indexed order
 
 ### Example
 * Please check out the [General SQLite Example](https://github.com/DizzasTeR/VCMP-Lua/wiki/SQLite3-Module-Database-exec)
