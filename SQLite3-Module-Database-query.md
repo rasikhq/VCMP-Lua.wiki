@@ -1,5 +1,5 @@
 # SQLiteDatabase
-## exec
+## query
 Executes a sqlite query
 ```cpp
 int SQLiteDatabase:query(string query [, ...optionalParameters])
