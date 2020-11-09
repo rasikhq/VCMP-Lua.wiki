@@ -1,6 +1,6 @@
 # MySQL Module
 
-The MySQL Module provides utilities to connect to connect to mysql databases and easily perform queries.
+The MySQL Module provides utilities to connect to mysql databases and easily perform queries.
 
 ## Methods
 * **MySQLAccount** — [MySQL.createAccount](https://github.com/DizzasTeR/VCMP-Lua/wiki/MySQL-Module-Account)
