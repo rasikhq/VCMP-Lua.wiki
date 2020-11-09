@@ -1,4 +1,5 @@
 # Modules
 
 * [MySQL](https://github.com/DizzasTeR/VCMP-Lua/wiki/MySQL-Module)
+* [SQLite3](https://github.com/DizzasTeR/VCMP-Lua/wiki/SQLite3-Module)
 * [Hashing](https://github.com/DizzasTeR/VCMP-Lua/wiki/Hashing-Module)
