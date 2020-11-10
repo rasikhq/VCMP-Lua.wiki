@@ -5,6 +5,7 @@
 * Object.type() — Returns entity type (string "Object")
 * Object.findByID(int id) — Returns a Object with the matching id, nil otherwise
 * Object.count() — Returns the total number of Object instances right now (Object count)
+* Object.getActive() — Returns a table of all objects
 
 ## Constructor(s)
 ```cpp
