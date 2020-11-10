@@ -5,10 +5,12 @@
 * Player.type() — Returns entity type (string "Player")
 * Player.findByID(int id) — Returns a Player with the matching id, nil otherwise
 * Player.count() — Returns the total number of Player objects right now (Player count)
+* Player.getActive(bool spawnedOnly = false) — Returns a table of all players in-game (Pass true to only get those who are spawned)
+* Player.msgAll(string msg [, int color = 0xRRGGBBAA])
 
 ## Methods
 
-* msg(string text) — Sends a chat message to the player
+* msg(string text [, int color = 0xRRGGBBAA]) — Sends a chat message to the player
 * setOption(PlayerOption option, bool status) — Sets state of a player option
 * getOption(PlayerOption option) — Gets the state of a player option
 * isPlayerStreamed(Player otherPlayer)
