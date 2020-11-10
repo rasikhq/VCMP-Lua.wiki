@@ -5,6 +5,7 @@
 * Vehicle.type() — Returns entity type (string "Vehicle")
 * Vehicle.findByID(int id) — Returns a Vehicle with the matching id, nil otherwise
 * Vehicle.count() — Returns the total number of Vehicle instances right now (Vehicle count)
+* Vehicle.getActive() — Returns a table of all vehicles
 
 ## Constructor(s)
 ```cpp
