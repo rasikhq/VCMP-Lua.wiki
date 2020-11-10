@@ -5,6 +5,7 @@
 * Pickup.type() — Returns Pickup type (string "Pickup")
 * Pickup.findByID(int id) — Returns a Pickup with the matching id, nil otherwise
 * Pickup.count() — Returns the total number of Pickup instances right now (Pickup count)
+* Pickup.getActive() — Returns a table of all pickups
 
 ## Constructor(s)
 ```cpp
