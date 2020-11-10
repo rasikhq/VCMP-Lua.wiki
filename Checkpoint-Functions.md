@@ -5,6 +5,7 @@
 * Checkpoint.type() — Returns Checkpoint type (string "Checkpoint")
 * Checkpoint.findByID(int id) — Returns a Checkpoint with the matching id, nil otherwise
 * Checkpoint.count() — Returns the total number of Checkpoint instances right now (Checkpoint count)
+* Checkpoint.getActive() — Returns a table of all checkpoints
 
 ## Constructor(s)
 _Note: Player can be passed as nil to create the checkpoint for all players_
