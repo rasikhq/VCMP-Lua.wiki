@@ -34,5 +34,5 @@ end
 -- callback versions
 connection:execute(function(result)
     print("OK")
-end, "SELECT * FROM test_table WHERE name LIKE ?", {"%dizz%"})
+end, "UPDATE test_table SET score = 100 WHERE name LIKE ?", {"%dizz%"})
 ```
