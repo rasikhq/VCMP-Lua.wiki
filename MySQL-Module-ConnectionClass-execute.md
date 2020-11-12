@@ -32,7 +32,7 @@ end
 ### Example #2
 ```lua
 -- callback versions
-connection:query(function(result)
+connection:execute(function(result)
     print("OK")
 end, "SELECT * FROM test_table WHERE name LIKE ?", {"%dizz%"})
 ```
