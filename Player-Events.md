@@ -1,7 +1,7 @@
 # Player Events
 
 * [onClientData(Player player, Stream stream, int size)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onClientData)
-* [onPlayerMouleList(Player player, string list)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerMouleList)
+* [onPlayerModuleList(Player player, string list)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerModuleList)
 * [onPlayerConnection(string playerName, int nameBufferSize, string userPassword, string ip)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerConnection)
 * [onPlayerConnect(Player player)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerConnect)
 * [onPlayerDisconnect(Player player, DisconnectReason reason)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerDisconnect)
