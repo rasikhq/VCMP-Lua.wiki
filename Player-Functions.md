@@ -18,6 +18,15 @@
 * playSound3D(int sound [, table position OR float x, float y, float z])
 * setWeapon(int weaponID, int ammo)
 * giveWeapon(int weaponID, int ammo)
+* setVehicle(Vehicle vehicle [, int slot = 0])
+* redirect(string ip, int port, string serverPassword)
+* setCamera:
+    * setCamera(Table cameraPosition, Table lookAtPosition)
+    * setCamera(float camX, float camY, float camZ, float lookX, float lookY, float lookZ)
+* restoreCamera()
+* selectClass() — Forces player to select whatever skin/class is being viewed during class selection
+* setAnimation([int groupID = 0, ] int animationID)
+* eject() — Eject player from vehicle
 
 ### Read-Only Methods
 
