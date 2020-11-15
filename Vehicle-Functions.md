@@ -15,7 +15,7 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 
 ### Read-Only Methods
 
-* getType() — Same as static type (TO BE ADDED)
+* getType() — Same as static type
 * getID() — Return vehicle's ID
 * getModel() - Return vehicle's Model
 
@@ -29,6 +29,10 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 * setSpeed:
     * setSpeed([VehicleSpeed speedType = VehicleSpeed.normal], float x, float y, float z, bool addSpeed)
     * setSpeed([VehicleSpeed speedType = VehicleSpeed.normal], table speedValues, bool addSpeed)
+* getRotation() — Returns a table: { euler = {x, y, z}, quaternion = {x, y, z, w} }
+* setRotation:
+    * setRotation(Table rotation) — If the table can be 3 values (Euler) or 4 values (Quaternion)
+    * setRotation(float x, float y, float z [, float w])
 
 ### Properties
 
