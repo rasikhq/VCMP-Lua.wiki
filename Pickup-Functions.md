@@ -15,6 +15,7 @@ Pickup:new(int model, int world, int quantity, float x, float y, float z, int al
 
 ### Read-Only Methods
 
+* getType() — Returns the entity type (Same as static)
 * getID() — Return Pickup's ID
 
 ## Methods
