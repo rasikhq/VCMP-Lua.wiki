@@ -15,7 +15,7 @@ Object:new(int model, int world, table transform)
 
 ### Read-Only Methods
 
-* getType() — Same as static type (TO BE ADDED)
+* getType() — Same as static type
 * getID() — Return object's ID
 * getModel() - Return object's Model
 
