@@ -16,7 +16,7 @@ Checkpoint:new(Player createFor, int world, bool isSphere, float x, float y, flo
 
 ### Read-Only Methods
 
-* getType() — Same as static type (TO BE ADDED)
+* getType() — Same as static type
 * getID() — Return Checkpoint's ID
 
 ## Methods
