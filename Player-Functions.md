@@ -49,6 +49,7 @@
 
 ### Properties
 
+* data — Table
 * position — Table
 * angle — float
 * admin — bool
