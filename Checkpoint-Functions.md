@@ -28,6 +28,7 @@ Checkpoint:new(Player createFor, int world, bool isSphere, float x, float y, flo
 
 ### Properties
 
+* data — Table
 * position — Table
 * world — int
 * radius — float
