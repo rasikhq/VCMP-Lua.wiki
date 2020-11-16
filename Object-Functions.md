@@ -39,6 +39,7 @@ Object:new(int model, int world, table transform)
 
 ### Properties
 
+* data — Table
 * position — Table
 * angle — Table
 * world — int
