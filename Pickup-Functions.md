@@ -28,6 +28,7 @@ Pickup:new(int model, int world, int quantity, float x, float y, float z, int al
 
 ### Properties
 
+* data — Table
 * position — Table
 * world — int
 * alpha — int
