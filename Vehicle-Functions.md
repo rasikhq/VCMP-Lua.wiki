@@ -36,6 +36,7 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 
 ### Properties
 
+* data — Table
 * position — Table
 * angle/rotation — Table { euler = {x, y, z}, quaternion = {x, y, z, w} }
 * world — int
