@@ -2,7 +2,7 @@
 ***
 ## Weapon Class
 
-### Functions
+### Static Functions
 * data(int weaponID, int field [, double value]):
     * returns the data for the weapon and field if no value is provided
     * sets the weapon field value if a value is provided
