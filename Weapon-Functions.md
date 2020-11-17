@@ -13,5 +13,5 @@
 
 ***
 
-* getWeaponID(string weaponName)
-* getWeaponName(int weaponID)
+* getID(string weaponName)
+* getName(int weaponID)
