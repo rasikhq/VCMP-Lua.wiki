@@ -2,7 +2,7 @@
 ***
 ## Sound Class
 
-### Functions
+### Static Functions
 * play
     * play([int world, ] int sound)
     * play([int world, ] table position)
