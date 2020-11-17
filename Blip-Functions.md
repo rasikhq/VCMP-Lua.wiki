@@ -2,7 +2,7 @@
 ***
 ## Blip Class
 
-### Functions
+### Static Functions
 * create — Returns **Sprite ID**:
     * create([int id, ] int world, table position, int scale, int color, int spriteID)
     * create([int id, ] int world, float x, float y, float z, int scale, int color, int spriteID)
