@@ -2,7 +2,7 @@
 ***
 ## Server Class
 
-## Functions
+## Static Functions
 ### Settings
 * [getSettings()](https://github.com/DizzasTeR/VCMP-Lua/wiki/Server-Functions-getSettings)
 
