@@ -4,6 +4,7 @@
 - You can use it to script your own server. Here you can find all events developed.
 -
 - Rewritten in Lua by DMWarrior.
+- Fixed and updated (DizzasTeR)
 -
 - VC:MP Official: www.vc-mp.org
 - Forum: forum.vc-mp.org
