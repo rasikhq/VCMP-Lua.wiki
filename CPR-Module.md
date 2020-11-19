@@ -1,7 +1,7 @@
 # CPR Module
 
 ## Static Functions
-* _Table_ Remote.fetch(string url, table params, table authentication)
+* _Table_ Remote.fetch(string url, table params, table authentication) — **Works for HTTP URLS**
 
 ## General Example
 ```lua
