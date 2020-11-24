@@ -20,4 +20,14 @@
 ```lua
 local response = Remote.fetch("http://postman-echo.com/get?foo1=bar1&foo2=bar2", {}, {})
 iprint(response)
+
+function test(result)
+    iprint(result)
+end
+
+Remote.post(test, "http://www.httpbin.org/post",
+                {
+                    payload = {myKey = "my Value"},
+                    body = "RAW body test"
+                })
 ```
