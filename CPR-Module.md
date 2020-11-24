@@ -19,6 +19,7 @@
 ## General Example
 ```lua
 local response = Remote.fetch("http://postman-echo.com/get?foo1=bar1&foo2=bar2", {}, {})
+-- Handler function not provided, the script hangs and waits for the above call to get a response
 iprint(response)
 
 function test(result)
