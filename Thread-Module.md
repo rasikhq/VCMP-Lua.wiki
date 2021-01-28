@@ -31,10 +31,15 @@ Event.bind("onServerInit", function()
         return j
     end)
 
+    t:destroy()
+
     while not t:ready() and not t:cancelled() do
         print("waiting...")
     end
+    
+    if not t:cancelled() then
+        print(t:get())
+    end
 
-    print(t:get())
 end)
 ```
