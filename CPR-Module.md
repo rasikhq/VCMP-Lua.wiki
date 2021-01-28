@@ -1,7 +1,8 @@
 # CPR Module
 
 ## Static Functions
-* _Table_ Remote.fetch(_[function handler, ]_ string url, table params, table authentication) — **Works for HTTP URLS**    
+* _Table_ Remote.fetch(_[function handler, ]_ string url, table params, table authentication)
+ 
 **Note: If you provide a handler function, ASYNC mode is used. The function gets called with the response when it completes**
 
 * _Table_ Remote.post(_[function handler, ]_ string url, table options) — **Works for HTTP URLS**
@@ -15,6 +16,8 @@
 ***(You can skip specific values by just not providing them in your table)***    
 
 **Note: If you provide a handler function, ASYNC mode is used. The function gets called with the response when it completes**
+
+* _Bool_ Remote.setSSLCerts(string PEMFile) — Set certification PEM info to use HTTPS URLs, always returns true
 
 ## General Example
 ```lua
