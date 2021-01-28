@@ -15,6 +15,8 @@ Thread:new()
 * wait() — Holds the main thread until the workerFunction thread finishes
 * get() — Gets the result of workerFunction if its ready
 * ready() — Returns true if the workerFunction has completed execution, false otherwise
+* cancelled() — Returns true if thread was destroyed using the destroy method
+* destroy() — Cancels the value produced by the workerFunction and invalidates ready, get and wait methods.
 
 ## General Example
 ```lua
