@@ -2,8 +2,7 @@
 ## execute
 Executes a mysql query and returns the number of affected rows
 ```cpp
-int MySQLConnection:execute(string query [, ...optionalParameters])
-int MySQLConnection:execute(function callback, string query [, ...optionalParameters])
+int MySQLConnection:execute([function callback, ] string query [, ...optionalParameters])
 ```
 
 ### Parameters
