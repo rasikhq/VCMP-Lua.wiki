@@ -6,7 +6,7 @@ int MySQLConnection:execute([function callback, ] string query [, ...optionalPar
 ```
 
 ### Parameters
-* _string_ function — Function to call with the number of affected rows **(OPTIONAL)**
+* _optional_ _string_ function — Function to call with the number of affected rows **(OPTIONAL)**
 * _string_ query — The query to execute
 * _optional_ optionalParameters — Forward any extra parameters with the query (Used for prepared statements)
 
