@@ -2,8 +2,7 @@
 ## query
 Executes a mysql query and returns the result as a table
 ```cpp
-int MySQLConnection:query(string query [, ...optionalParameters])
-int MySQLConnection:query(function callback, string query [, ...optionalParameters])
+int MySQLConnection:query([function callback, ] string query [, ...optionalParameters])
 ```
 
 ### Parameters
