@@ -2,8 +2,7 @@
 ## insert
 Performs an insertion query and returns the last inserted row id
 ```cpp
-int MySQLConnection:insert(string query [, ...optionalParameters])
-int MySQLConnection:insert(function callback, string query [, ...optionalParameters])
+int MySQLConnection:insert([function callback, ] string query [, ...optionalParameters])
 ```
 
 ### Parameters
