@@ -23,3 +23,11 @@ Timer.create(function(myNum, myMsg)
     Logger.info("["..myNum.."] -> "..myMsg) 
 end, 1000, 1, 100, "My Message")
 ```
+
+
+### Example #2
+```lua
+Timer.create(function(data)
+    iprint(data)
+end, 1000, 1, {100, "My other message", secret = "value"})
+```
