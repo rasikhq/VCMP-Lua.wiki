@@ -5,7 +5,7 @@
  
 **Note: If you provide a handler function, ASYNC mode is used. The function gets called with the response when it completes**
 
-* _Table_ Remote.post(_[function handler, ]_ string url, table options) — **Works for HTTP URLS**
+* _Table_ Remote.post(_[function handler, ]_ string url, table options)
 * * _options_:  
 {   
     params = {key1 = _value1_, key2 = _value2_, ...},   
