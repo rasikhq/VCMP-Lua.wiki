@@ -6,8 +6,8 @@
 ### Settings
 * [getSettings()](https://github.com/DizzasTeR/VCMP-Lua/wiki/Server-Functions-getSettings)
 
-* getOption(ServerOption option) — Gets value of a server option
-* setOption(ServerOption option, bool toggle) — Toggles a server option
+* getOption([ServerOption](https://github.com/DizzasTeR/VCMP-Lua/wiki/General-Constants) option) — Gets value of a server option
+* setOption([ServerOption](https://github.com/DizzasTeR/VCMP-Lua/wiki/General-Constants) option, bool toggle) — Toggles a server option
 
 * getName() — _string_ Server Name
 * setName(string newServerName)
