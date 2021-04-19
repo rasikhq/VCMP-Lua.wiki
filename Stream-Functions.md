@@ -3,6 +3,11 @@
 ## Class Static Functions
 * None
 
+## Constructor(s)
+```cpp
+Stream:new()
+```
+
 ## Methods
 
 * readByte() — Read data as bytes
