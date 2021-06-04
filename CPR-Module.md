@@ -7,8 +7,8 @@
 
 * _Table_ Remote.post(_[function handler, ]_ string url, table options)
 * * _options_:  
-{   
-    params = {key1 = _value1_, key2 = _value2_, ...},   
+* * *{   
+* * *    params = {key1 = _value1_, key2 = _value2_, ...},   
     header = {key1 = _value1_, key2 = _value2_, ...},   
     body = "",    
     payload = {key1 = _value1_, key2 = _value2_, ...}   
