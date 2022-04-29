@@ -42,7 +42,7 @@ end
 
 ```lua
 Event.bind('onPlayerConnect', function( player )
-    player:msg( 'Welcome to the server ' .. player.name .. '!', tocolor(255,255,255) ) -- white
-    player:msg( 'Don't forget your password.', tocolor(255,0,0) ) -- red
+    player:msg( "Welcome to the server " .. player.name .. "!", tocolor(255,255,255) ) -- white
+    player:msg( "Don't forget your password.", tocolor(255,0,0) ) -- red
 end)
 ```
