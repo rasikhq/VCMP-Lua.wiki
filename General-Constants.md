@@ -1,29 +1,28 @@
 # General Constants
 
 ## ServerOption
-* deathMessages
-* driveBy
-* driveOnWater
-* fastSwitch
-* flyingCars
-* frameLimit
-* friendlyFire
-* joinMessages
-* jumpSwitch
-* shootInAir
-* nametags
-* teamMarkersOnly
-* stuntBike
-* syncFrameLimiter
-* taxiBoostJump
-* wallGlitch
-* deathMessages
-* classes
-* chatTags
-* backfaceCulling
-* heliBladeDamage
-* perfectHandling
-* showMarkers
+* 0 | syncFrameLimiter
+* 1 | frameLimit
+* 2 | taxiBoostJump
+* 3 | driveOnWater
+* 4 | fastSwitch
+* 5 | friendlyFire
+* 6 | driveBy
+* 7 | perfectHandling
+* 8 | flyingCars
+* 9 | jumpSwitch
+* 10 | showMarkers
+* 11 | teamMarkersOnly
+* 12 | stuntBike
+* 13 | shootInAir
+* 14 | nametags
+* 15 | joinMessages
+* 16 | deathMessages
+* 17 | chatTags
+* 18 | classes
+* 19 | wallGlitch
+* 20 | backfaceCulling
+* 21 | heliBladeDamage
 
 ## DisconnectReason
 * timeout
