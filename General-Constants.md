@@ -55,11 +55,11 @@
 ***
 
 ## BodyPart
-* body
-* torso
-* leftArm
-* rightArm
-* leftLeg
-* rightLeg
-* head
-* inVehicle
+* 0 | body
+* 1 | torso
+* 2 | leftArm
+* 3 | rightArm
+* 4 | leftLeg
+* 5 | rightLeg
+* 6 | head
+* 7 | inVehicle
