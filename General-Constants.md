@@ -25,11 +25,11 @@
 * 21 | heliBladeDamage
 
 ## DisconnectReason
-* timeout
-* quit
-* kick / ban / kickban
-* crash
-* ac
+* 0 |timeout
+* 1 | quit
+* 2 | kick / ban / kickban
+* 3 | crash
+* 4 | ac - anticheat
 
 ***
 
