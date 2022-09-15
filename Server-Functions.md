@@ -46,3 +46,5 @@
 * gameSpeed
 * flightAltitude
 * vehicleRespawnHeight
+* wastedSettings — table with keys-values for: deathTimer, fadeTimer, fadeInSpeed, fadeOutSpeed, fadeColour, corpseFadeStart, corpseFadeTime
+* killDelay
