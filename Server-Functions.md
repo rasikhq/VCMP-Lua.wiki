@@ -46,5 +46,17 @@
 * gameSpeed
 * flightAltitude
 * vehicleRespawnHeight
-* wastedSettings — table with keys-values for: deathTimer, fadeTimer, fadeInSpeed, fadeOutSpeed, fadeColour, corpseFadeStart, corpseFadeTime
+* wastedSettings
+```lua
+WastedSettings table:
+{
+    ["deathTimer"] = number,
+    ["fadeTimer"] = number,
+    ["fadeInSpeed"] = float,
+    ["fadeOutSpeed"] = float,
+    ["fadeColour"] = number,
+    ["corpseFadeStart"] = number,
+    ["corpseFadeTime"] = number
+}
+```
 * killDelay
