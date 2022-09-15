@@ -12,7 +12,7 @@
 ## Methods
 
 * msg(string msg [, int color = 0xRRGGBBAA]) — Sends a chat message to the player
-* announceAll(string msg [, int type = 0]) — Sends a game message to the player
+* announce(string msg [, int type = 0]) — Sends a game message to the player
 * setOption(PlayerOption option, bool status) — Sets state of a player option
 * getOption(PlayerOption option) — Gets the state of a player option
 * isPlayerStreamed(Player otherPlayer)
