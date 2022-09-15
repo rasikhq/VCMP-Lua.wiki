@@ -24,12 +24,32 @@
 * 20 | backfaceCulling
 * 21 | heliBladeDamage
 
+## PlayerOption
+0 | controllable
+1 | driveBy
+2 | whiteScanlines
+3 | greenScanlines
+4 | widescreen
+5 | showMarkers
+6 | canAttack
+7 | hasMarker
+8 | chatTagsEnabled
+9 | drunkEffects
+
 ## DisconnectReason
-* 0 |timeout
+* 0 | timeout
 * 1 | quit
 * 2 | kick / ban / kickban
 * 3 | crash
 * 4 | ac - anticheat
+
+## VehicleUpdate
+0 | driverSync
+1 | otherSync
+2 | position
+3 | health
+4 | colour
+5 | rotation
 
 ***
 
