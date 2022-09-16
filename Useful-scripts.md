@@ -15,7 +15,7 @@ Here is a list of comparisons between Squirrel Plugin functions and equivalents 
 |ClientMessage|chatMessage.client|(_String_ **message**, _Player_ **player**, _int_ **R**, _int_ **G**, _int_ **B**)
 |ClientMessageToAll|chatMessage.clientToAll|(_String_ **message**, _int_ **R**, _int_ **G**, _int_ **B**)
 
-## Script
+### Script
 ```lua
 chatMessage = {
     private = function(player, message)
@@ -61,7 +61,7 @@ chatMessage = {
 
 [tocolor](https://github.com/DizzasTeR/VCMP-Lua/wiki/Useful-Functions#tocolor) function is required.
 
-## Example
+### Example
 ```lua
 Event.bind("onPlayerConnect", function(player)
     chatMessage.private(player, "chatMessage.private: Only you can read this. #1")
