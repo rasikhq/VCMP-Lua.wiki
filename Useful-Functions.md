@@ -40,7 +40,7 @@ tocolor = function( r, g, b, a )
 end
 ```
 
-## Example
+### Example
 ```lua
 Event.bind('onPlayerConnect', function( player )
     player:msg( "Welcome to the server " .. player.name .. "!", tocolor(255,255,255) ) -- white
