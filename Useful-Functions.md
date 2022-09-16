@@ -41,7 +41,6 @@ end
 ```
 
 ## Example
-
 ```lua
 Event.bind('onPlayerConnect', function( player )
     player:msg( "Welcome to the server " .. player.name .. "!", tocolor(255,255,255) ) -- white
@@ -49,3 +48,39 @@ Event.bind('onPlayerConnect', function( player )
 end)
 ```
 ***
+
+# isNumeric
+### Description
+
+This function checks if a value is of type integer. Equivalent to `IsNum` from the Squirrel VCMP plugin.
+```lua
+isNumeric(string)
+```
+
+### Returns
+A boolean indicating whether the text used is integer.
+
+### Function
+```lua
+function isNumeric(string)
+    if tonumber(string) ~= nil then
+        return true
+    end
+    return false
+end
+```
+
+### Example
+```lua
+Event.bind('onPlayerCommand' function(player, command, args)
+    if command == "test" then
+        if not args then player:msg("Please write a text!", {255, 0, 0})
+        else
+            if isNumeric(args) then
+                player:msg(args .. " is a numeric value!", {0, 255, 0})
+            else player:msg(args .. " is not a numeric value!", {0, 255, 0})
+            end
+        end
+    end
+end)
+```
