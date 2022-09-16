@@ -67,9 +67,10 @@ onPlayerRequestEnterVehicle(Player player, Vehicle vehicle, int seat)
 **Example:**
 ```lua
 function onPlayerRequestEnterVehicle(player, vehicle, seat)
-  if(seat > 0) then
-      player:msg("You are trying to get into this car as a " .. (seat > 0 and "passenger" or "driver") .. ".")
-  end
+    if(seat > 0) then
+        player:msg("You are trying to get into this car as a " .. (seat > 0 and "passenger" or "driver") .. ".")
+    end
+    return 1
 end
 ```
 
@@ -77,5 +78,42 @@ end
 * vehicle: The vehicle requested by the player.
 * seat: The car seat the player is trying to sit in. (0 for driver, 1 or higher for passengers)
 ***
-* [onPlayerEnterVehicle(Player player, Vehicle vehicle, int seat)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerEnterVehicle)
-* [onPlayerExitVehicle(Player player, Vehicle vehicle)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerExitVehicle)
+# onPlayerEnterVehicle
+**Description:**
+Event called when a player enters a vehicle.
+
+**Parameters:**
+```lua
+onPlayerEnterVehicle(Player player, Vehicle vehicle, int seat)
+```
+
+**Example:**
+```lua
+function onPlayerEnterVehicle(player, vehicle, seat)
+    player:msg("You have entered the vehicle and are in seat " .. seat .. " (Status: " .. (seat > 0 and "Passenger" or "Driver") .. ").")
+end
+```
+
+* player: The player who entered the vehicle.
+* vehicle: The vehicle used by the player.
+* seat: The car seat the player is trying to sit in. (0 for driver, 1 or higher for passengers)
+***
+# onPlayerExitVehicle
+**Description:**
+Event called when a player leaves a vehicle.
+
+**Parameters:**
+```lua
+onPlayerExitVehicle(Player player, Vehicle vehicle)
+```
+
+**Example:**
+```lua
+function onPlayerExitVehicle(player, vehicle)
+    player:msg("You exited vehicle " .. vehicle:getID() .. ".")
+end
+```
+
+* player: The player who exited the vehicle.
+* vehicle: The vehicle that was abandoned by the player.
+***
