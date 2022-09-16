@@ -1,15 +1,15 @@
-# Useful Functions
-***
+# tocolor
+### Description
 
 This function retrieves the hex number of a specified color.
 ```lua
 tocolor( r, g, b, a ) -- alpha is optional
 ```
 
-## Returns
-Returns a single value representing the color.
+### Returns
+A single value representing the color.
 
-## Function
+### Function
 ```lua
 tocolor = function( r, g, b, a )
     local hexadecimal = '0x'
