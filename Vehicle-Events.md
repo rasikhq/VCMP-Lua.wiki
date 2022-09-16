@@ -1,8 +1,11 @@
-# Vehicle Events
-
-## onVehicleUpdate
+# onVehicleUpdate
 **Description:**
 This event is called when the vehicle has update change.
+
+**Parameters:**
+```lua
+onVehicleUpdate(Vehicle vehicle, int updateType)
+```
 
 **Example:**
 ```lua
@@ -13,11 +16,45 @@ function onVehicleUpdate(vehicle, updateType)
     end
 end
 ```
-* vehicle: The vehicle that was updated.
+* vehicle: The updated vehicle.
 * [updateType](https://github.com/DizzasTeR/VCMP-Lua/wiki/General-Constants#vehicleupdate): The type of the update.
 ***
-* [onVehicleExplode(Vehicle vehicle)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Vehicle-Events-onVehicleExplode)
-* [onVehicleRespawn(Vehicle vehicle)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Vehicle-Events-onVehicleRespawn)
+# onVehicleExplode
+**Description:**
+This event is called when a vehicle explodes.
+
+**Parameters:**
+```lua
+onVehicleExplode(Vehicle vehicle)
+```
+
+**Example:**
+```lua
+function onVehicleExplode(vehicle)
+    local districtName = Map.getDistrictName(vehicle.position)
+    Player.msgAll("Vehicle " .. vehicle:getID() .. " exploded in " .. districtName  .. ".")
+end
+```
+* vehicle: The exploded vehicle.
+***
+# onVehicleRespawn
+**Description:**
+This event is called when a vehicle respawns.
+
+**Parameters:**
+```lua
+onVehicleRespawn(Vehicle vehicle)
+```
+
+**Example:**
+```lua
+function onVehicleRespawn(vehicle)
+    local districtName = Map.getDistrictName(vehicle.position)
+    Player.msgAll("Vehicle " .. vehicle:getID() .. " has respawned in " .. districtName  .. ".")
+end
+```
+* vehicle: The vehicle that respawned.
+***
 
 * [onPlayerRequestEnterVehicle(Player player, Vehicle vehicle, int seat)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerRequestEnterVehicle)
 * [onPlayerEnterVehicle(Player player, Vehicle vehicle, int seat)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerEnterVehicle)
