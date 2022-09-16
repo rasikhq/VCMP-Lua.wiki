@@ -6,6 +6,12 @@
 * Vehicle.findByID(int id) — Returns a Vehicle with the matching id, nil otherwise
 * Vehicle.count() — Returns the total number of Vehicle instances right now (Vehicle count)
 * Vehicle.getActive() — Returns a table of all vehicles
+* Vehicle.resetAllHandlings() — Resets all server vehicle models handling to default.
+* Vehicle.modelHandlingRuleExists(int model, int rule) —
+* Vehicle.resetModelHandlingRule(int model, int rule) — Reset handling rule for a specific vehicle model.
+* Vehicle.resetModelHandlingRules(int model) — Reset handling rules for a specified vehicle model.
+* Vehicle.getModelHandlingRule(int model, int rule) — Get handling data of specific vehicle model. Returns a float value.
+* Vehicle.setModelHandlingRule(int model, int rule, float value) — Set handling rule for a specific vehicle model!
 
 ## Constructor(s)
 ```cpp
@@ -33,6 +39,11 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 * setRotation:
     * setRotation(Table rotation) — If the table can be 3 values (Euler) or 4 values (Quaternion)
     * setRotation(float x, float y, float z [, float w])
+* resetHandling() — Reset all handling rules
+* resetHandlingRule(int rule / table rulesToReset) — Reset handling rule/data
+* hasHandlingRule(int rule) — Boolean indicating if a handling rule on a vehicle instance was changed or not
+* getHandlingRule(int rule) — Get handling rule of vehicle. Returns a float value
+* setHandlingRule(int rule, float value) — Set handling rule to vehicle
 
 ### Properties
 
