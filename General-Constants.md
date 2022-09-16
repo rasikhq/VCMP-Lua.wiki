@@ -45,12 +45,17 @@
 * 4 | ac - anticheat
 
 ## VehicleUpdate
+
 * 0 | driverSync
 * 1 | otherSync
 * 2 | position
-* 3 | health
-* 4 | colour
-* 5 | rotation
+* 4 | health
+* 5 | colour
+* 6 | rotation
+
+**Notes**
+
+ID 3 was not specified in the plugin header. Just ignore it.
 
 ***
 
