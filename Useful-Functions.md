@@ -74,11 +74,11 @@ end
 ```lua
 Event.bind('onPlayerCommand' function(player, command, args)
     if command == "test" then
-        if not args then player:msg("Please write a text!", {255, 0, 0})
+        if not args then player:msg("Please write a text!", 0xFF4040)
         else
             if isNumeric(args) then
-                player:msg(args .. " is a numeric value!", {0, 255, 0})
-            else player:msg(args .. " is not a numeric value!", {0, 255, 0})
+                player:msg(args .. " is a numeric value!", 0x90EE90)
+            else player:msg(args .. " is not a numeric value!", 0xFFFF00)
             end
         end
     end
