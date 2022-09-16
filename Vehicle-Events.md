@@ -55,7 +55,27 @@ end
 ```
 * vehicle: The vehicle that respawned.
 ***
+# onPlayerRequestEnterVehicle
+**Description:**
+This event is called when a player tries to enter a vehicle.
 
-* [onPlayerRequestEnterVehicle(Player player, Vehicle vehicle, int seat)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerRequestEnterVehicle)
+**Parameters:**
+```lua
+onPlayerRequestEnterVehicle(Player player, Vehicle vehicle, int seat)
+```
+
+**Example:**
+```lua
+function onPlayerRequestEnterVehicle(player, vehicle, seat)
+  if(seat > 0) then
+      player:msg("You are trying to get into this car as a " .. (seat > 0 and "passenger" or "driver") .. ".")
+  end
+end
+```
+
+* player: The player who is trying to use the vehicle.
+* vehicle: The vehicle requested by the player.
+* seat: The car seat the player is trying to sit in. (0 for driver, 1 or higher for passengers)
+***
 * [onPlayerEnterVehicle(Player player, Vehicle vehicle, int seat)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerEnterVehicle)
 * [onPlayerExitVehicle(Player player, Vehicle vehicle)](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Events-onPlayerExitVehicle)
