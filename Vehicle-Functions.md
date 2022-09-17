@@ -7,7 +7,7 @@
 * Vehicle.count() — Returns the total number of Vehicle instances right now (Vehicle count)
 * Vehicle.getActive() — Returns a table of all vehicles
 * Vehicle.resetAllHandlings() — Resets all server vehicle models handling to default.
-* Vehicle.modelHandlingRuleExists(int model, int rule) —
+* Vehicle.modelHandlingRuleExists(int model, int rule) — Checks if a rule exists on model, returns a numeric that you can cast to boolean
 * Vehicle.resetModelHandlingRule(int model, int rule) — Reset handling rule for a specific vehicle model.
 * Vehicle.resetModelHandlingRules(int model) — Reset handling rules for a specified vehicle model.
 * Vehicle.getModelHandlingRule(int model, int rule) — Get handling data of specific vehicle model. Returns a float value.
