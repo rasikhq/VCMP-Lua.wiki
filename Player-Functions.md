@@ -13,8 +13,8 @@
 
 * msg(string msg [, int color = 0xRRGGBBAA]) — Sends a chat message to the player
 * announce(string msg [, int type = 0]) — Sends a game message to the player
-* setOption(PlayerOption option, bool status) — Sets state of a player option
-* getOption(PlayerOption option) — Gets the state of a player option
+* [setOption](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Constants#playeroption)(PlayerOption option, bool status) — Sets state of a player option
+* [getOption](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Constants#playeroption)(PlayerOption option) — Gets the state of a player option
 * isPlayerStreamed(Player otherPlayer)
 * playSound(int sound)
 * playSound3D(int sound [, table position OR float x, float y, float z])
