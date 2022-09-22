@@ -38,7 +38,7 @@
 * getUID() — Return player's Unique ID (string)
 * getUID2() — Return player's Secondary Unique ID (string)
 * getKey() — Return player's key (int)
-* getState() — Return the player's state (int)
+* [getState](https://github.com/DizzasTeR/VCMP-Lua/wiki/Player-Constants#playerstate)() — Return the player's state (int)
 * getUniqueWorld() — Return the player's unique world (int)
 * getClass() — Return player's class
 * isOnline() — Checks if the player is online or not (bool)
