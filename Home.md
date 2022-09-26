@@ -8,6 +8,6 @@ Welcome to the VCMP-Lua wiki!
 ### VCMP Blank Server Script
 * [VCMP Blank Server](https://github.com/DizzasTeR/VCMP-Lua/wiki/Blank-Script) (Lua version, converted by [@DMWarior, VCMP Forum](https://forum.vc-mp.org/profile/DMWarrior/))
 
-### Useful session
+### Useful section
 * [Functions](https://github.com/DizzasTeR/VCMP-Lua/wiki/Useful-Functions)
 * [Scripts](https://github.com/DizzasTeR/VCMP-Lua/wiki/Useful-Scripts)
