@@ -1,6 +1,9 @@
 Following is a list of useful scripts created by users of this plugin and decided to share!
 
 # Chat Messages
+
+<details>
+
 ### Description
 This system uses a more simplified way of sending messages to the player's chat. The colors used are similar to those used in the Official VCMP Squirrel Plugin.
 
@@ -73,3 +76,5 @@ Event.bind("onPlayerConnect", function(player)
     chatMessage.clientToAll("chatMessage.clientToAll: Everyone can read this. #3", 255, 255, 0)
 end)
 ```
+
+</details>
