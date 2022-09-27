@@ -1,6 +1,9 @@
 Following is a list of useful functions created by users of this plugin and decided to share!
 
 # tocolor
+
+<details>
+
 ### Description
 This function retrieves the hex number of a specified color.
 ```lua
@@ -47,8 +50,12 @@ Event.bind('onPlayerConnect', function( player )
 end)
 ```
 ***
+</details>
 
 # isNumeric
+
+<details>
+
 ### Description
 
 This function checks if a value is of type integer. Equivalent to `IsNum` from the Squirrel VCMP plugin.
@@ -84,7 +91,13 @@ Event.bind('onPlayerCommand' function(player, command, args)
 end)
 ```
 ***
+
+</details>
+
 # split
+
+<details>
+
 ### Description
 This function takes a string as its first parameter and searches that string for the character or characters contained in the string passed as its second parameter. If it finds any of these separator characters, it divides the main string at the location(s) of those characters and places the resulting sub-strings into a new array which it returns.
 
@@ -126,7 +139,12 @@ Output:
 ```
 ***
 
+</details>
+
 # getTok
+
+<details>
+
 ### Description
 This function splits a string using the given separating character and returns one specified substring.
 
@@ -171,7 +189,13 @@ Output:
 ]]
 ```
 ***
+
+</details>
+
 # numTok
+
+<details>
+
 ### Description
 This function is used to return the number of tokens remaining in the string using a delimiter set.
 
@@ -204,3 +228,5 @@ Output:
 ]]
 ```
 ***
+
+</details>
