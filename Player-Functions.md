@@ -34,6 +34,7 @@
 * eject() — Eject player from vehicle
 * kick() — Kick player from server
 * ban() — Ban player from server
+* setAlpha(int) — Set player's alpha
 
 
 ### Read-Only Methods
@@ -54,6 +55,7 @@
 * getPing() — Return player's ping (int)
 * getFPS() — Return player's FPS (float)
 * getModules() — Requests modules from player and calls the module event
+* getAlpha() — Return player's alpha (int)
 
 ### Properties
 
