@@ -28,6 +28,11 @@
     * setClassCameraLook(Table position)
     * setClassCameraLook(float x, float y, float z)
 
+### Administrative
+* banIP(string ip)
+* unbanIP(string ip)
+* isIPBanned(string ip)
+
 ### Skin
 * getSkinID(string skinName)
 * getSkinName(int skinID)
