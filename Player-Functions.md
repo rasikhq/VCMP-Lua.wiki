@@ -8,6 +8,7 @@
 * Player.getActive(bool spawnedOnly = false) — Returns a table of all players in-game (Pass true to only get those who are spawned)
 * Player.msgAll(string msg [, int color = 0xRRGGBBAA])
 * Player.announceAll(string msg [, int type = 0])
+* Player.kick(instance Player)
 
 ## Methods
 
@@ -20,6 +21,8 @@
 * playSound3D(int sound [, table position OR float x, float y, float z])
 * setWeapon(int weaponID, int ammo)
 * giveWeapon(int weaponID, int ammo)
+* removeWeapon(int weaponID)
+* disarm() — Removes all weapons from the player.
 * setVehicle(Vehicle vehicle [, int slot = 0])
 * redirect(string ip, int port, string serverPassword)
 * setCamera:
@@ -29,6 +32,9 @@
 * selectClass() — Forces player to select whatever skin/class is being viewed during class selection
 * setAnimation([int groupID = 0, ] int animationID)
 * eject() — Eject player from vehicle
+* kick() — Kick player from server
+* ban() — Ban player from server
+
 
 ### Read-Only Methods
 
