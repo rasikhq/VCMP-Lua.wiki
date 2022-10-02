@@ -58,6 +58,7 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 * color — Table - {primaryColor, secondaryColor}
 * radio — int
 * damage — int
+* immunity — int
 
 ### Handling
 * 1 Mass
