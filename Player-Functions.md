@@ -49,6 +49,7 @@
 * getUniqueWorld() — Return the player's unique world (int)
 * getClass() — Return player's class
 * isOnline() — Checks if the player is online or not (bool)
+* isAway() — Checks if the player is AFK or not (bool)
 * isSpawned() — Is the player spawned or not (bool)
 * isTyping() — Is the player typing (chatbox open) (bool)
 * isCrouching() — Is the player crouching (bool)
