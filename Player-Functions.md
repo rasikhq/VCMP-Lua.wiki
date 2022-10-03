@@ -34,7 +34,7 @@
 * eject() — Eject player from vehicle
 * kick() — Kick player from server
 * ban() — Ban player from server
-* setAlpha(int) — Set player's alpha
+* setAlpha(int, fadeTime) — Set player's alpha
 
 
 ### Read-Only Methods
