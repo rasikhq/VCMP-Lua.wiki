@@ -8,7 +8,6 @@
 * Player.getActive(bool spawnedOnly = false) — Returns a table of all players in-game (Pass true to only get those who are spawned)
 * Player.msgAll(string msg [, int color = 0xRRGGBBAA])
 * Player.announceAll(string msg [, int type = 0])
-* Player.kick(instance Player)
 
 ## Methods
 
