@@ -29,8 +29,8 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 
 * destroy() — Destroys and deletes the vehicle
 * streamedForPlayer(Player player) — Is the vehicle streamed for player or not (bool)
-* getOption(VehicleOption option) — Return the state of a vehicle option
-* setOption(VehicleOption option, bool status) — Set the state of a vehicle option
+* getOption([VehicleOption](https://github.com/DizzasTeR/VCMP-Lua/wiki/Vehicle-Constants#vehicleoption) option) — Return the state of a vehicle option
+* setOption([VehicleOption](https://github.com/DizzasTeR/VCMP-Lua/wiki/Vehicle-Constants#vehicleoption) option, bool status) — Set the state of a vehicle option
 * getSpeed([VehicleSpeed speedType]) — Returns a table with speed {x, y, z}
 * setSpeed:
     * setSpeed([VehicleSpeed speedType = VehicleSpeed.normal], float x, float y, float z, bool addSpeed)
