@@ -28,6 +28,8 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 ## Methods
 
 * destroy() — Destroys and deletes the vehicle
+* respawn() — This function will instantly respawn the specified vehicle instance
+* repair() / fix()  — This function will fix the vehicle.
 * streamedForPlayer(Player player) — Is the vehicle streamed for player or not (bool)
 * getOption([VehicleOption](https://github.com/DizzasTeR/VCMP-Lua/wiki/Vehicle-Constants#vehicleoption) option) — Return the state of a vehicle option
 * setOption([VehicleOption](https://github.com/DizzasTeR/VCMP-Lua/wiki/Vehicle-Constants#vehicleoption) option, bool status) — Set the state of a vehicle option
@@ -39,11 +41,18 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 * setRotation:
     * setRotation(Table rotation) — If the table can be 3 values (Euler) or 4 values (Quaternion)
     * setRotation(float x, float y, float z [, float w])
+* getPartStatus(part) — returns status for part
+* setPartStatus(part, status)
+* getTyreStatus(part) — returns status for part
+* setTyreStatus(part, status)
 * resetHandling() — Reset all handling rules
 * resetHandlingRule(int rule / table rulesToReset) — Reset handling rule/data
 * hasHandlingRule(int rule) — Boolean indicating if a handling rule on a vehicle instance was changed or not
 * getHandlingRule(int rule) — Get handling rule of vehicle. Returns a float value
 * setHandlingRule(int rule, float value) — Set handling rule to vehicle
+* getOccupant(seat) — returns Player on seat or nil if seat is empty
+* getTurretRotation() — returns float, float (horizontal, vertical) rotations
+
 
 ### Properties
 
@@ -59,6 +68,7 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 * radio — int
 * damage — int
 * immunity — int
+* taxiLight — getter/setter (status: bool)
 
 ### Handling
 * 1 Mass
