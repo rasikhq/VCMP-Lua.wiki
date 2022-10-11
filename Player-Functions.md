@@ -28,7 +28,8 @@
     * setCamera(Table cameraPosition, Table lookAtPosition)
     * setCamera(float camX, float camY, float camZ, float lookX, float lookY, float lookZ)
 * restoreCamera()
-* selectClass() — Forces player to select whatever skin/class is being viewed during class selection
+* selectClass() — Takes the player to the class selection screen
+* forceSpawn() — Forces player to select whatever skin/class is being viewed during class selection
 * setAnimation([int groupID = 0, ] int animationID)
 * eject() — Eject player from vehicle
 * kick() — Kick player from server
