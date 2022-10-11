@@ -68,7 +68,7 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 * radio — int
 * damage — int
 * immunity — int
-* taxiLight — getter/setter (status: bool)
+* taxiLight — bool
 
 ### Handling
 * 1 Mass
