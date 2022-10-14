@@ -50,7 +50,7 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 * hasHandlingRule(int rule) — Boolean indicating if a handling rule on a vehicle instance was changed or not
 * getHandlingRule(int rule) — Get handling rule of vehicle. Returns a float value
 * setHandlingRule(int rule, float value) — Set handling rule to vehicle
-* getOccupant(seat) — returns Player on seat or nil if seat is empty
+* getOccupant(seat) — The value passed to it is the slot number. 0 for driver, 1-8 for passengers.
 * getTurretRotation() — returns float, float (horizontal, vertical) rotations
 
 
