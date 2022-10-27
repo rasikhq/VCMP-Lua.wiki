@@ -37,6 +37,8 @@
 * getSkinID(string skinName)
 * getSkinName(int skinID)
 
+### Explosion
+* createExplosion(int world, int type, table position, Player/nil creator, bool grounded)
 ***
 
 ## Properties
