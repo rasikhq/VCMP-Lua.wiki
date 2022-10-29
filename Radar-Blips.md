@@ -1,3 +1,5 @@
+These are the game's native IDs that can be manipulated using [these functions](https://github.com/DizzasTeR/VCMP-Lua/wiki/Blip-Functions)
+
 |               Sprite               |  ID   |          Description        |
 | :--------------------------------: | :---: | --------------------------- |
 | ![](https://imgur.com/zN9qJkC.jpg) |   0   | Sizable and Colorable Blip  |
