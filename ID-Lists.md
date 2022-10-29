@@ -1,1 +1,1 @@
-* [Radar Blips](https://github.com/DizzasTeR/VCMP-Lua/wiki/Map_Icons)
+* [Radar Blips](https://github.com/DizzasTeR/VCMP-Lua/wiki/Radar_Blips)
