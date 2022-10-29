@@ -1,5 +1,7 @@
-These are the game's native IDs that can be manipulated using [these functions](https://github.com/DizzasTeR/VCMP-Lua/wiki/Blip-Functions)
+See [how to manipulate a blip radar](https://github.com/DizzasTeR/VCMP-Lua/wiki/Blip-Functions).
 
+### Native blips
+These are the game's IDs that can be manipulated using [these functions](https://github.com/DizzasTeR/VCMP-Lua/wiki/Blip-Functions)
 |               Sprite               |  ID   |          Description        |
 | :--------------------------------: | :---: | --------------------------- |
 | ![](https://imgur.com/zN9qJkC.jpg) |   0   | Sizable and Colorable Blip  |
@@ -41,3 +43,6 @@ These are the game's native IDs that can be manipulated using [these functions](
 | ![](https://imgur.com/4AoFX9a.jpg) |   37  | Espantoso                   |
 | ![](https://imgur.com/5oC4ocA.jpg) |   38  | Emotion 98                  |
 | ![](https://imgur.com/JaVGzhA.jpg) |   39  | Wave 103                    |
+
+### Creating new blips
+Put the icon file at `store/mapicons/` folder. Icon name should be `m<icon id>_<name>`. Id begins with 100 and you an write anything at <name>. Icon's format should be PNG.
