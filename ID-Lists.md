@@ -2,7 +2,7 @@
 * [Radar Blips](https://github.com/DizzasTeR/VCMP-Lua/wiki/Radar-Blips)
 * [Sounds](https://github.com/DizzasTeR/VCMP-Lua/wiki/Sounds)
 * [Weather](https://github.com/DizzasTeR/VCMP-Lua/wiki/Weather)
-* [Vehicle Colors](https://github.com/DizzasTeR/VCMP-Lua/wiki/Vehicle-Colors)
+* [Vehicles](https://github.com/DizzasTeR/VCMP-Lua/wiki/Vehicles)
 * [Team Colors](https://github.com/DizzasTeR/VCMP-Lua/wiki/Team-Colors)
 * [Explosion Types](https://github.com/DizzasTeR/VCMP-Lua/wiki/Explosion-Types)
 
