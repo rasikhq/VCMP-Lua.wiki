@@ -6,6 +6,9 @@
 ### Settings
 * [getSettings()](https://github.com/DizzasTeR/VCMP-Lua/wiki/Server-Functions-getSettings)
 
+* getMaxPlayers()
+* setMaxPlayers()
+
 * getOption([ServerOption](https://github.com/DizzasTeR/VCMP-Lua/wiki/General-Constants) option) — Gets value of a server option
 * setOption([ServerOption](https://github.com/DizzasTeR/VCMP-Lua/wiki/General-Constants) option, bool toggle) — Toggles a server option
 
@@ -52,6 +55,7 @@
 * waterLevel
 * gameSpeed
 * flightAltitude
+* maxPlayers
 * vehicleRespawnHeight
 * wastedSettings
 ```lua
