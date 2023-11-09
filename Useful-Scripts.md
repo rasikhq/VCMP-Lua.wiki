@@ -35,7 +35,7 @@ chatMessage = {
         player:msg(message, tocolor(10, 91, 157))
     end,
   
-    toAll = function(message, english)
+    toAll = function(message)
         for i, player in pairs(Player.getActive()) do
             player:msg(message, tocolor(10, 91, 157))
         end
