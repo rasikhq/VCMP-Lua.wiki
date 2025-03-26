@@ -8,6 +8,9 @@
 * ghost — Toggle vehicle ghost mode
 * sirent — Toggle vehicle siren
 * singleUse — _Not documented_
+* engine — Toggle vehicle engine
+* boot — Toggle vehicle boot
+* bonnet — Toggle vehicle bonnet
 
 ***
 
