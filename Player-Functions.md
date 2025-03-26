@@ -86,7 +86,7 @@
 * weaponSlot — int
 * spectateTarget — Player
 * drunkHandling - int
-* drunkvisuals - int
+* drunkVisuals - int
 
 ### General Example
 
