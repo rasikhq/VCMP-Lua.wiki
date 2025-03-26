@@ -35,7 +35,10 @@
 * kick() — Kick player from server
 * ban() — Ban player from server
 * setAlpha(int, fadeTime) — Set player's alpha
-
+* kill() - Kill the player
+* set3DArrowToPlayer(Player otherPlayer, bool state) - Makes a 3d arrow appear on top of the other player
+* setDrunkHandling(int drunkLevel) - Make player drunk
+* setDrunkVisuals(int drunkVisuals) - ?
 
 ### Read-Only Methods
 
@@ -57,6 +60,9 @@
 * getFPS() — Return player's FPS (float)
 * getModules() — Requests modules from player and calls the module event
 * getAlpha() — Return player's alpha (int)
+* get3DArrowToPlayer(Player otherPlayer) - Return if 3D arrow is current in that player
+* getDrunkHandling() - Return player drunk level
+* getDrunkVisuals() - Return player current drunk visual
 
 ### Properties
 
@@ -79,6 +85,8 @@
 * vehicle — Vehicle
 * weaponSlot — int
 * spectateTarget — Player
+* drunkHandling - int
+* drunkvisuals - int
 
 ### General Example
 
