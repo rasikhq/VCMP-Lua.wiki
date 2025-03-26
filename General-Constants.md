@@ -36,7 +36,7 @@
 * 7 | hasMarker
 * 8 | chatTagsEnabled
 * 9 | drunkEffects
-* 10| bleeding
+* 10 | bleeding
 
 ## DisconnectReason
 
