@@ -52,6 +52,8 @@ Vehicle:new(int model, int world, table positionAndAngle [, int primaryColor, in
 * setHandlingRule(int rule, float value) — Set handling rule to vehicle
 * getOccupant(seat) — The value passed to it is the slot number. 0 for driver, 1-8 for passengers.
 * getTurretRotation() — returns float, float (horizontal, vertical) rotations
+* set3DArrowToPlayer(Player otherPlayer, bool state) — Makes a 3d arrow appear on top of the vehicle to player
+* get3DArrowToPlayer(Player otherPlayer) — Return if 3D arrow is current in that player
 
 
 ### Properties
