@@ -23,6 +23,7 @@
 * 19 | wallGlitch
 * 20 | backfaceCulling
 * 21 | heliBladeDamage
+* 22 | disableCrouch
 
 ## PlayerOption
 * 0 | controllable
@@ -35,6 +36,7 @@
 * 7 | hasMarker
 * 8 | chatTagsEnabled
 * 9 | drunkEffects
+* 10| bleeding
 
 ## DisconnectReason
 
