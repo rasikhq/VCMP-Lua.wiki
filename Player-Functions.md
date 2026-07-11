@@ -38,7 +38,7 @@
 * kill() — Kill the player
 * set3DArrowToPlayer(Player otherPlayer, bool state) — Makes a 3d arrow appear on top of the other player
 * setDrunkHandling(int drunkLevel) — Make player drunk
-* setDrunkVisuals(int drunkVisuals) — ?
+* setDrunkVisuals(int drunkVisuals) — Sets the player's drunk visual level
 
 ### Read-Only Methods
 
