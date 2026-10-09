@@ -1,3 +1,11 @@
+# DEPRECATED WIKI
+
+The following wiki documentation is only valid for `v2.x`. The new released version `3.0` has all of its documentation under `docs`. Please see `README` for more details
+
+
+***
+
+
 Welcome to the VCMP-Lua wiki!
 
 * [Constants](https://github.com/DizzasTeR/VCMP-Lua/wiki/Constants)
